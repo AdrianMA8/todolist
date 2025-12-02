@@ -1,0 +1,99 @@
+/* Fuente y colores base */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* Contenedor principal */
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    width: 350px;
+}
+
+/* Título */
+h1 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* Input y botones */
+#taskInput {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: border 0.3s;
+    margin-bottom: 10px;
+}
+
+#taskInput:focus {
+    border-color: #3498db;
+}
+
+button {
+    padding: 10px 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#addBtn {
+    background: #3498db;
+    color: #fff;
+    margin-left: 8px;
+}
+
+#addBtn:hover {
+    background: #2980b9;
+    transform: scale(1.05);
+}
+
+#clearBtn {
+    background: #e74c3c;
+    color: #fff;
+    margin-top: 15px;
+    width: 100%;
+}
+
+#clearBtn:hover {
+    background: #c0392b;
+    margin-top: 20px;
+}
+
+#taskList li {
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.3s, transform 0.2s;
+    cursor: pointer;
+}
+
+#taskList li:hover {
+    background: #eef3f7;
+    transform: scale(1.01);
+}
+
+/*marcar tarea completada*/
+.done {
+    text-decoration: line-through;
+    color: #aaa;
+    opacity: 0.7;
+}
